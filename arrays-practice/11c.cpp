@@ -1,0 +1,15 @@
+/* copy one arry into other*/
+ #include<iostream>
+  using namespace std;
+  int main(){
+  int array1 [10]={1,2,3,4,5,6,7,8,9,10};
+  int array2 [10];
+	for(int i=0 ; i <10; i++){
+  	array2[i] = array1[i];
+  }
+  for(int i=0 ; i <10; i++) {
+  	cout<<array2[i]<<" ";	
+  }
+  
+    return 0;
+  }
